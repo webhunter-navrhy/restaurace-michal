@@ -9,7 +9,12 @@
       "h": 1335,
       "alt": {
         "cs": "Tanečníci v krojích v sále Restaurantu Michal",
-        "en": "Dancers in folk costumes in the hall of Restaurant Michal"
+        "en": "Dancers in folk costumes in the hall of Restaurant Michal",
+        "de": "Tänzer in Volkstrachten im Saal des Restaurants Michal",
+        "fr": "Danseurs en costumes folkloriques dans la salle du restaurant Michal",
+        "es": "Bailarines con trajes folclóricos en el salón del restaurante Michal",
+        "it": "Ballerini in costumi folcloristici nella sala del ristorante Michal",
+        "zh": "身着民族服饰的舞者在米哈尔餐厅大厅"
       }
     },
     "stitek": {
@@ -123,12 +128,12 @@
     },
     "pozn": {
       "cs": " dítě do 12 let 50 % sleva, dítě do 6 let zdarma\n\nZáloha ve výši 50% z celkového počtu osob při rezervaci . Zbytek úhrady klient v den akce na místě.\n\nUhrazením zálohy jsou místa garantovaná .",
-      "de": "",
-      "en": "",
-      "es": "",
-      "fr": "",
-      "it": "",
-      "zh": ""
+      "de": "Kinder bis 12 Jahre: 50 % Ermäßigung; Kinder bis 6 Jahre: kostenlos.\n\nBei der Reservierung ist eine Anzahlung in Höhe von 50 % der Gesamtpersonenzahl zu leisten. Der Rest wird am Veranstaltungstag vor Ort bezahlt.\n\nMit der Zahlung der Anzahlung sind die Plätze garantiert.",
+      "en": "Children up to 12 years: 50% discount; children up to 6 years: free of charge.\n\nA deposit of 50% of the total number of guests is payable upon booking. The remaining amount is paid on the day of the event at the venue.\n\nPlaces are guaranteed once the deposit has been paid.",
+      "es": "Niños hasta 12 años: 50 % de descuento; niños hasta 6 años: gratis.\n\nAl hacer la reserva se abona un anticipo del 50 % del total de personas. El resto se paga en el local el día del evento.\n\nLas plazas quedan garantizadas con el pago del anticipo.",
+      "fr": "Enfants jusqu’à 12 ans : 50 % de réduction ; enfants jusqu’à 6 ans : gratuit.\n\nUn acompte de 50 % du nombre total de personnes est à verser lors de la réservation. Le solde est réglé sur place le jour de l’événement.\n\nLes places sont garanties dès le versement de l’acompte.",
+      "it": "Bambini fino a 12 anni: sconto del 50 %; bambini fino a 6 anni: gratis.\n\nAl momento della prenotazione è richiesto un acconto pari al 50 % del numero totale di persone. Il saldo si paga sul posto il giorno dell’evento.\n\nCon il versamento dell’acconto i posti sono garantiti.",
+      "zh": "12岁以下儿童享受五折优惠；6岁以下儿童免费。\n\n预订时需支付总人数50%的订金，余款于活动当天在现场支付。\n\n支付订金后，座位即获保证。"
     },
     "fotky": [
       {
@@ -138,7 +143,12 @@
         "h": 1402,
         "alt": {
           "cs": "Cimbálová muzika Alexandra Vrábela",
-          "en": "Cimbalom band of Alexandr Vrábel"
+          "en": "Cimbalom band of Alexandr Vrábel",
+          "de": "Zimbalkapelle von Alexandr Vrábel",
+          "fr": "Orchestre de cymbalum d’Alexandr Vrábel",
+          "es": "Orquesta de címbalo de Alexandr Vrábel",
+          "it": "Orchestra di cimbalom di Alexandr Vrábel",
+          "zh": "亚历山大·弗拉贝尔的钦巴龙乐队"
         }
       },
       {
@@ -148,7 +158,12 @@
         "h": 1684,
         "alt": {
           "cs": "Folklórní tanec v Restaurantu Michal",
-          "en": "Folk dance at Restaurant Michal"
+          "en": "Folk dance at Restaurant Michal",
+          "de": "Volkstanz im Restaurant Michal",
+          "fr": "Danse folklorique au restaurant Michal",
+          "es": "Baile folclórico en el restaurante Michal",
+          "it": "Danza folcloristica al ristorante Michal",
+          "zh": "米哈尔餐厅的民俗舞蹈"
         }
       },
       {
@@ -158,7 +173,12 @@
         "h": 1309,
         "alt": {
           "cs": "Sál Restaurantu Michal",
-          "en": "Dining hall of Restaurant Michal"
+          "en": "Dining hall of Restaurant Michal",
+          "de": "Saal des Restaurants Michal",
+          "fr": "Salle du restaurant Michal",
+          "es": "Salón del restaurante Michal",
+          "it": "Sala del ristorante Michal",
+          "zh": "米哈尔餐厅大厅"
         }
       },
       {
@@ -168,7 +188,12 @@
         "h": 1334,
         "alt": {
           "cs": "Tradiční česká kuchyně",
-          "en": "Traditional Czech cuisine"
+          "en": "Traditional Czech cuisine",
+          "de": "Traditionelle tschechische Küche",
+          "fr": "Cuisine tchèque traditionnelle",
+          "es": "Cocina checa tradicional",
+          "it": "Cucina ceca tradizionale",
+          "zh": "传统捷克美食"
         }
       }
     ],
@@ -479,7 +504,12 @@
       "sm": "img/foto/interier-06-sm.webp",
       "alt": {
         "cs": "Klenutý sál s cimbálem",
-        "en": "Vaulted hall with a cimbalom"
+        "en": "Vaulted hall with a cimbalom",
+        "de": "Gewölbter Saal mit Zimbal",
+        "fr": "Salle voûtée avec cymbalum",
+        "es": "Sala abovedada con címbalo",
+        "it": "Sala a volta con cimbalom",
+        "zh": "设有钦巴龙的拱顶大厅"
       }
     },
     "stitek": {

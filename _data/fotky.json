@@ -1,988 +1,1413 @@
 {
- "hero": [
-  {
-   "src": "img/foto/tanecnici-11.webp",
-   "sm": "img/foto/tanecnici-11-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   }
-  }
- ],
- "onas": [
-  {
-   "src": "img/foto/dum-01.webp",
-   "sm": "img/foto/dum-01-sm.webp",
-   "w": 2000,
-   "h": 1185,
-   "alt": {
-    "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
-    "en": "Entrance to Restaurant Michal, Náprstkova 8"
-   }
-  }
- ],
- "predstaveni": [
-  {
-   "src": "img/foto/tanecnici-05.webp",
-   "sm": "img/foto/tanecnici-05-sm.webp",
-   "w": 1486,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-07.webp",
-   "sm": "img/foto/tanecnici-07-sm.webp",
-   "w": 2000,
-   "h": 1786,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-02.webp",
-   "sm": "img/foto/tanecnici-02-sm.webp",
-   "w": 2000,
-   "h": 1402,
-   "alt": {
-    "cs": "Cimbálová muzika Alexandra Vrábela",
-    "en": "Dulcimer band of Alexandr Vrábel"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-10.webp",
-   "sm": "img/foto/tanecnici-10-sm.webp",
-   "w": 2000,
-   "h": 1684,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-08.webp",
-   "sm": "img/foto/tanecnici-08-sm.webp",
-   "w": 2000,
-   "h": 1918,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-14.webp",
-   "sm": "img/foto/tanecnici-14-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-01.webp",
-   "sm": "img/foto/tanecnici-01-sm.webp",
-   "w": 2000,
-   "h": 1325,
-   "alt": {
-    "cs": "Kroje – region Vlčnov",
-    "en": "Folk costumes – Vlčnov region"
-   }
-  }
- ],
- "pruh": [
-  {
-   "src": "img/foto/folklor-13.webp",
-   "sm": "img/foto/folklor-13-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   }
-  }
- ],
- "kuchyne": [
-  {
-   "src": "img/foto/jidlo-16.webp",
-   "sm": "img/foto/jidlo-16-sm.webp",
-   "w": 2000,
-   "h": 1334,
-   "alt": {
-    "cs": "Český talíř se dvěma druhy zelí a dvěma druhy knedlíků (pečené vepřové, uzená domácí šunka, pečená kachna)",
-    "en": "Czech plate (baked pork, homemade smoked ham, baked duck) with two kinds of cabbage and dumplings)"
-   }
-  },
-  {
-   "src": "img/foto/jidlo-01.webp",
-   "sm": "img/foto/jidlo-01-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Košíček z lineckého těsta s krémem z bílé čokolády a tvarohu, zdobený ovocem",
-    "en": "shortbread tart filled with sweet cottage cheese and white chocolate garnished with fresh fruits"
-   }
-  }
- ],
- "sbirka": [
-  {
-   "src": "img/foto/interier-07.webp",
-   "sm": "img/foto/interier-07-sm.webp",
-   "w": 2000,
-   "h": 1201,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal s obrazy",
-    "en": "Interior of Restaurant Michal with paintings"
-   }
-  }
- ],
- "rezervace": [
-  {
-   "src": "img/foto/tanecnici-16.webp",
-   "sm": "img/foto/tanecnici-16-sm.webp",
-   "w": 1335,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   }
-  }
- ],
- "uvod_galerie": [
-  {
-   "src": "img/foto/folklor-02.webp",
-   "sm": "img/foto/folklor-02-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   }
-  },
-  {
-   "src": "img/foto/interier-05.webp",
-   "sm": "img/foto/interier-05-sm.webp",
-   "w": 2000,
-   "h": 1309,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   }
-  },
-  {
-   "src": "img/foto/jidlo-07.webp",
-   "sm": "img/foto/jidlo-07-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Krevety s omáčkou z krvavých pomerančů",
-    "en": "Prawns with blood orange sauce"
-   }
-  },
-  {
-   "src": "img/foto/tanecnici-09.webp",
-   "sm": "img/foto/tanecnici-09-sm.webp",
-   "w": 1335,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   }
-  },
-  {
-   "src": "img/foto/jidlo-05.webp",
-   "sm": "img/foto/jidlo-05-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Chřestový krém s vejcem",
-    "en": "Asparagus cream with egg"
-   }
-  }
- ],
- "zahlavi": [
-  {
-   "src": "img/foto/folklor-01.webp",
-   "sm": "img/foto/folklor-01-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Chodsko",
-    "en": "Folk costumes – Chodsko region"
-   },
-   "stranka": "predstaveni"
-  },
-  {
-   "src": "img/foto/folklor-05.webp",
-   "sm": "img/foto/folklor-05-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Staré Město (detail)",
-    "en": "Folk costumes – Staré Město region (detail)"
-   },
-   "stranka": "sbirka"
-  },
-  {
-   "src": "img/foto/jidlo-12.webp",
-   "sm": "img/foto/jidlo-12-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Pečená masa -konfitované kachní stehno, marinovaný bůček, telecí roláda, červené zelí, karlovarský a bramboroví knedlík , bramboráček",
-    "en": "Roasted meats - confit duck leg, marinated pork belly, veal roulade, red cabbage, dumplings, potato pancakes"
-   },
-   "stranka": "menu"
-  },
-  {
-   "src": "img/foto/folklor-10.webp",
-   "sm": "img/foto/folklor-10-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "stranka": "galerie"
-  },
-  {
-   "src": "img/foto/interier-05.webp",
-   "sm": "img/foto/interier-05-sm.webp",
-   "w": 2000,
-   "h": 1309,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "stranka": "balicky"
-  },
-  {
-   "src": "img/foto/interier-06.webp",
-   "sm": "img/foto/interier-06-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "stranka": "rezervace"
-  },
-  {
-   "src": "img/foto/dum-02.webp",
-   "sm": "img/foto/dum-02-sm.webp",
-   "w": 2000,
-   "h": 1394,
-   "alt": {
-    "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
-    "en": "Entrance to Restaurant Michal, Náprstkova 8"
-   },
-   "stranka": "kontakt"
-  }
- ],
- "galerie": [
-  {
-   "src": "img/foto/tanecnici-01.webp",
-   "sm": "img/foto/tanecnici-01-sm.webp",
-   "w": 2000,
-   "h": 1325,
-   "alt": {
-    "cs": "Kroje – region Vlčnov",
-    "en": "Folk costumes – Vlčnov region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-02.webp",
-   "sm": "img/foto/tanecnici-02-sm.webp",
-   "w": 2000,
-   "h": 1402,
-   "alt": {
-    "cs": "Cimbálová muzika Alexandra Vrábela",
-    "en": "Dulcimer band of Alexandr Vrábel"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-03.webp",
-   "sm": "img/foto/tanecnici-03-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Tanečníci v krojích – region Staré Město a jihočeská Blata",
-    "en": "Dancers in folk costumes – Staré Město and South Bohemian Blata regions"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-04.webp",
-   "sm": "img/foto/tanecnici-04-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-05.webp",
-   "sm": "img/foto/tanecnici-05-sm.webp",
-   "w": 1486,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-06.webp",
-   "sm": "img/foto/tanecnici-06-sm.webp",
-   "w": 2000,
-   "h": 1501,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-07.webp",
-   "sm": "img/foto/tanecnici-07-sm.webp",
-   "w": 2000,
-   "h": 1786,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-08.webp",
-   "sm": "img/foto/tanecnici-08-sm.webp",
-   "w": 2000,
-   "h": 1918,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-09.webp",
-   "sm": "img/foto/tanecnici-09-sm.webp",
-   "w": 1335,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-10.webp",
-   "sm": "img/foto/tanecnici-10-sm.webp",
-   "w": 2000,
-   "h": 1684,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-11.webp",
-   "sm": "img/foto/tanecnici-11-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-12.webp",
-   "sm": "img/foto/tanecnici-12-sm.webp",
-   "w": 1335,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-13.webp",
-   "sm": "img/foto/tanecnici-13-sm.webp",
-   "w": 2000,
-   "h": 1701,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-14.webp",
-   "sm": "img/foto/tanecnici-14-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-15.webp",
-   "sm": "img/foto/tanecnici-15-sm.webp",
-   "w": 1398,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/tanecnici-16.webp",
-   "sm": "img/foto/tanecnici-16-sm.webp",
-   "w": 1335,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region jihočeská Blata",
-    "en": "Folk costumes – South Bohemian Blata region"
-   },
-   "kat": "predstaveni"
-  },
-  {
-   "src": "img/foto/folklor-01.webp",
-   "sm": "img/foto/folklor-01-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Chodsko",
-    "en": "Folk costumes – Chodsko region"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-02.webp",
-   "sm": "img/foto/folklor-02-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Staré Město",
-    "en": "Folk costumes – Staré Město region"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-03.webp",
-   "sm": "img/foto/folklor-03-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Detva",
-    "en": "Folk costumes – Detva region"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-04.webp",
-   "sm": "img/foto/folklor-04-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Chodsko (podzimní kroj)",
-    "en": "Folk costumes – Chodsko region (autumn costume)"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-05.webp",
-   "sm": "img/foto/folklor-05-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Kroje – region Staré Město (detail)",
-    "en": "Folk costumes – Staré Město region (detail)"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-06.webp",
-   "sm": "img/foto/folklor-06-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Staré Město (detail šátků)",
-    "en": "Folk costumes – Staré Město region (headscarves detail)"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-07.webp",
-   "sm": "img/foto/folklor-07-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Kroje – region Detva (detail)",
-    "en": "Folk costumes – Detva region (detail)"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-08.webp",
-   "sm": "img/foto/folklor-08-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Folklórní kroje",
-    "en": "Folk costumes"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-09.webp",
-   "sm": "img/foto/folklor-09-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-10.webp",
-   "sm": "img/foto/folklor-10-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-11.webp",
-   "sm": "img/foto/folklor-11-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-12.webp",
-   "sm": "img/foto/folklor-12-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-13.webp",
-   "sm": "img/foto/folklor-13-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-14.webp",
-   "sm": "img/foto/folklor-14-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/folklor-15.webp",
-   "sm": "img/foto/folklor-15-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Happening „Cimbály na ulicích“",
-    "en": "“Cimbály na ulicích” happening"
-   },
-   "kat": "folklor"
-  },
-  {
-   "src": "img/foto/interier-01.webp",
-   "sm": "img/foto/interier-01-sm.webp",
-   "w": 2000,
-   "h": 1209,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-02.webp",
-   "sm": "img/foto/interier-02-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-03.webp",
-   "sm": "img/foto/interier-03-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-04.webp",
-   "sm": "img/foto/interier-04-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-05.webp",
-   "sm": "img/foto/interier-05-sm.webp",
-   "w": 2000,
-   "h": 1309,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-06.webp",
-   "sm": "img/foto/interier-06-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal",
-    "en": "Interior of Restaurant Michal"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-07.webp",
-   "sm": "img/foto/interier-07-sm.webp",
-   "w": 2000,
-   "h": 1201,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal s obrazy",
-    "en": "Interior of Restaurant Michal with paintings"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/interier-08.webp",
-   "sm": "img/foto/interier-08-sm.webp",
-   "w": 2000,
-   "h": 1097,
-   "alt": {
-    "cs": "Interiér Restaurantu Michal s obrazy",
-    "en": "Interior of Restaurant Michal with paintings"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/dum-01.webp",
-   "sm": "img/foto/dum-01-sm.webp",
-   "w": 2000,
-   "h": 1185,
-   "alt": {
-    "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
-    "en": "Entrance to Restaurant Michal, Náprstkova 8"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/dum-02.webp",
-   "sm": "img/foto/dum-02-sm.webp",
-   "w": 2000,
-   "h": 1394,
-   "alt": {
-    "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
-    "en": "Entrance to Restaurant Michal, Náprstkova 8"
-   },
-   "kat": "interier"
-  },
-  {
-   "src": "img/foto/jidlo-01.webp",
-   "sm": "img/foto/jidlo-01-sm.webp",
-   "w": 2000,
-   "h": 1335,
-   "alt": {
-    "cs": "Košíček z lineckého těsta s krémem z bílé čokolády a tvarohu, zdobený ovocem",
-    "en": "shortbread tart filled with sweet cottage cheese and white chocolate garnished with fresh fruits"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-02.webp",
-   "sm": "img/foto/jidlo-02-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Pistáciový dort",
-    "en": "Pistachio cake"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-03.webp",
-   "sm": "img/foto/jidlo-03-sm.webp",
-   "w": 2000,
-   "h": 1334,
-   "alt": {
-    "cs": "Rybí cevish",
-    "en": "Fish ceviche"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-04.webp",
-   "sm": "img/foto/jidlo-04-sm.webp",
-   "w": 2000,
-   "h": 1505,
-   "alt": {
-    "cs": "Rybí carpaccio",
-    "en": "Fish carpaccio"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-05.webp",
-   "sm": "img/foto/jidlo-05-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Chřestový krém s vejcem",
-    "en": "Asparagus cream with egg"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-06.webp",
-   "sm": "img/foto/jidlo-06-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Zapečený lilek se sýrem a rajčaty",
-    "en": "Baked aubergine with cheese and tomatoes"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-07.webp",
-   "sm": "img/foto/jidlo-07-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Krevety s omáčkou z krvavých pomerančů",
-    "en": "Prawns with blood orange sauce"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-08.webp",
-   "sm": "img/foto/jidlo-08-sm.webp",
-   "w": 2000,
-   "h": 1360,
-   "alt": {
-    "cs": "Bramborová polévka s houbami",
-    "en": "Potato soup with mushrooms"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-09.webp",
-   "sm": "img/foto/jidlo-09-sm.webp",
-   "w": 1608,
-   "h": 2000,
-   "alt": {
-    "cs": "Smažené kousky ryby a zeleniny",
-    "en": "Fried pieces of fish and vegetables"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-10.webp",
-   "sm": "img/foto/jidlo-10-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Hráškovo - chřestové risotto s krevetou",
-    "en": "Pea - asparagus risotto with shrimp"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-11.webp",
-   "sm": "img/foto/jidlo-11-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Plněná taštička kachním masem, pyré z červeného zelí",
-    "en": "Stuffed duck meat pouch, red cabbage puree"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-12.webp",
-   "sm": "img/foto/jidlo-12-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Pečená masa -konfitované kachní stehno, marinovaný bůček, telecí roláda, červené zelí, karlovarský a bramboroví knedlík , bramboráček",
-    "en": "Roasted meats - confit duck leg, marinated pork belly, veal roulade, red cabbage, dumplings, potato pancakes"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-13.webp",
-   "sm": "img/foto/jidlo-13-sm.webp",
-   "w": 2000,
-   "h": 1333,
-   "alt": {
-    "cs": "Marinovaná vepřová žebra v černém pivě a bylinkách",
-    "en": "Pork ribs with herbs marinated on black beer"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-14.webp",
-   "sm": "img/foto/jidlo-14-sm.webp",
-   "w": 1333,
-   "h": 2000,
-   "alt": {
-    "cs": "Grilovaná masa - Kuřecí prso, vepřová panenka, hovězí Ryb- eye steak, pyré ze žluté mrkve a květáku, brokolice, chřest, telecí demi- glace",
-    "en": "Grilled meats - Chicken breast, pork tenderloin, beef fish-eye steak, yellow carrot and cauliflower puree, broccoli, asparagus, veal demi-glace"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-15.webp",
-   "sm": "img/foto/jidlo-15-sm.webp",
-   "w": 2000,
-   "h": 1246,
-   "alt": {
-    "cs": "Pečená kachna s červaným zelím s jablky",
-    "en": "Baked duck, red cabbage with apples, bread dumplings"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-16.webp",
-   "sm": "img/foto/jidlo-16-sm.webp",
-   "w": 2000,
-   "h": 1334,
-   "alt": {
-    "cs": "Český talíř se dvěma druhy zelí a dvěma druhy knedlíků (pečené vepřové, uzená domácí šunka, pečená kachna)",
-    "en": "Czech plate (baked pork, homemade smoked ham, baked duck) with two kinds of cabbage and dumplings)"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-17.webp",
-   "sm": "img/foto/jidlo-17-sm.webp",
-   "w": 2000,
-   "h": 1355,
-   "alt": {
-    "cs": "Vepřové koleno pečené na černém pivě s křenem, hořčicí a zelným salátem",
-    "en": "Pork knee baked in dark beer with horseradish, mustard and coleslaw salad"
-   },
-   "kat": "jidlo"
-  },
-  {
-   "src": "img/foto/jidlo-18.webp",
-   "sm": "img/foto/jidlo-18-sm.webp",
-   "w": 1736,
-   "h": 2000,
-   "alt": {
-    "cs": "Variace předkrmů - telecí tataráček, grilovaný lilek plněný čerstvým sýrem, kachní rilet s cibulovou marmeládou, konfitovaný husí žaludek",
-    "en": "Variations of appetizers - veal tartare, grilled eggplant stuffed with fresh cheese, duck rillet with onion marmalade, confit foie gras"
-   },
-   "kat": "jidlo"
-  }
- ],
- "kategorie": [
-  {
-   "id": "predstaveni",
-   "nazev": {
-    "cs": "Tanečníci a muzika",
-    "en": "Dancers & musicians",
-    "de": "Tänzer & Musiker",
-    "fr": "Danseurs et musiciens",
-    "es": "Bailarines y músicos",
-    "it": "Ballerini e musicisti",
-    "zh": "舞者与乐手"
-   }
-  },
-  {
-   "id": "folklor",
-   "nazev": {
-    "cs": "Folklór a kroje",
-    "en": "Folklore & costumes",
-    "de": "Folklore & Trachten",
-    "fr": "Folklore et costumes",
-    "es": "Folclore y trajes",
-    "it": "Folclore e costumi",
-    "zh": "民俗与服饰"
-   }
-  },
-  {
-   "id": "interier",
-   "nazev": {
-    "cs": "Interiér",
-    "en": "Interior",
-    "de": "Interieur",
-    "fr": "Intérieur",
-    "es": "Interior",
-    "it": "Interni",
-    "zh": "餐厅内景"
-   }
-  },
-  {
-   "id": "jidlo",
-   "nazev": {
-    "cs": "Jídlo",
-    "en": "Food",
-    "de": "Speisen",
-    "fr": "Cuisine",
-    "es": "Comida",
-    "it": "Cucina",
-    "zh": "美食"
-   }
-  }
- ]
+  "hero": [
+    {
+      "src": "img/foto/tanecnici-11.webp",
+      "sm": "img/foto/tanecnici-11-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      }
+    }
+  ],
+  "onas": [
+    {
+      "src": "img/foto/dum-01.webp",
+      "sm": "img/foto/dum-01-sm.webp",
+      "w": 2000,
+      "h": 1185,
+      "alt": {
+        "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
+        "en": "Entrance to Restaurant Michal, Náprstkova 8",
+        "de": "Eingang zum Restaurant Michal, Náprstkova 8",
+        "fr": "Entrée du restaurant Michal, Náprstkova 8",
+        "es": "Entrada del restaurante Michal, Náprstkova 8",
+        "it": "Ingresso del ristorante Michal, Náprstkova 8",
+        "zh": "米哈尔餐厅入口，Náprstkova 8"
+      }
+    }
+  ],
+  "predstaveni": [
+    {
+      "src": "img/foto/tanecnici-05.webp",
+      "sm": "img/foto/tanecnici-05-sm.webp",
+      "w": 1486,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-07.webp",
+      "sm": "img/foto/tanecnici-07-sm.webp",
+      "w": 2000,
+      "h": 1786,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-02.webp",
+      "sm": "img/foto/tanecnici-02-sm.webp",
+      "w": 2000,
+      "h": 1402,
+      "alt": {
+        "cs": "Cimbálová muzika Alexandra Vrábela",
+        "en": "Dulcimer band of Alexandr Vrábel",
+        "de": "Zimbalkapelle von Alexandr Vrábel",
+        "fr": "Orchestre de cymbalum d’Alexandr Vrábel",
+        "es": "Orquesta de címbalo de Alexandr Vrábel",
+        "it": "Orchestra di cimbalom di Alexandr Vrábel",
+        "zh": "亚历山大·弗拉贝尔的钦巴龙乐队"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-10.webp",
+      "sm": "img/foto/tanecnici-10-sm.webp",
+      "w": 2000,
+      "h": 1684,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-08.webp",
+      "sm": "img/foto/tanecnici-08-sm.webp",
+      "w": 2000,
+      "h": 1918,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-14.webp",
+      "sm": "img/foto/tanecnici-14-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-01.webp",
+      "sm": "img/foto/tanecnici-01-sm.webp",
+      "w": 2000,
+      "h": 1325,
+      "alt": {
+        "cs": "Kroje – region Vlčnov",
+        "en": "Folk costumes – Vlčnov region",
+        "de": "Volkstrachten – Region Vlčnov",
+        "fr": "Costumes folkloriques – région Vlčnov",
+        "es": "Trajes folclóricos – región de Vlčnov",
+        "it": "Costumi folcloristici – regione Vlčnov",
+        "zh": "民族服饰——夫尔奇诺夫地区"
+      }
+    }
+  ],
+  "pruh": [
+    {
+      "src": "img/foto/folklor-13.webp",
+      "sm": "img/foto/folklor-13-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      }
+    }
+  ],
+  "kuchyne": [
+    {
+      "src": "img/foto/jidlo-16.webp",
+      "sm": "img/foto/jidlo-16-sm.webp",
+      "w": 2000,
+      "h": 1334,
+      "alt": {
+        "cs": "Český talíř se dvěma druhy zelí a dvěma druhy knedlíků (pečené vepřové, uzená domácí šunka, pečená kachna)",
+        "en": "Czech plate (baked pork, homemade smoked ham, baked duck) with two kinds of cabbage and dumplings)",
+        "de": "Tschechischer Teller mit zwei Sorten Kraut und zwei Sorten Knödeln (Schweinebraten, hausgeräucherter Schinken, Entenbraten)",
+        "fr": "Assiette tchèque avec deux sortes de chou et deux sortes de knedlíky (rôti de porc, jambon fumé maison, canard rôti)",
+        "es": "Plato checo con dos tipos de col y dos tipos de albóndigas (cerdo asado, jamón ahumado casero, pato asado)",
+        "it": "Piatto ceco con due tipi di cavolo e due tipi di canederli (arrosto di maiale, prosciutto affumicato della casa, anatra arrosto)",
+        "zh": "捷克拼盘，配两种酸菜和两种面包团子（烤猪肉、自制烟熏火腿、烤鸭）"
+      }
+    },
+    {
+      "src": "img/foto/jidlo-01.webp",
+      "sm": "img/foto/jidlo-01-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Košíček z lineckého těsta s krémem z bílé čokolády a tvarohu, zdobený ovocem",
+        "en": "shortbread tart filled with sweet cottage cheese and white chocolate garnished with fresh fruits",
+        "de": "Mürbeteig-Törtchen mit Creme aus weißer Schokolade und Quark, mit Früchten garniert",
+        "fr": "Tartelette sablée à la crème de chocolat blanc et fromage frais, décorée de fruits",
+        "es": "Cestita de masa quebrada con crema de chocolate blanco y requesón, decorada con fruta",
+        "it": "Cestino di pasta frolla con crema al cioccolato bianco e ricotta, decorato con frutta",
+        "zh": "酥皮小塔，配白巧克力凝乳奶油，点缀水果"
+      }
+    }
+  ],
+  "sbirka": [
+    {
+      "src": "img/foto/interier-07.webp",
+      "sm": "img/foto/interier-07-sm.webp",
+      "w": 2000,
+      "h": 1201,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal s obrazy",
+        "en": "Interior of Restaurant Michal with paintings",
+        "de": "Innenraum des Restaurants Michal mit Gemälden",
+        "fr": "Intérieur du restaurant Michal avec des tableaux",
+        "es": "Interior del restaurante Michal con cuadros",
+        "it": "Interno del ristorante Michal con quadri",
+        "zh": "米哈尔餐厅内部，墙上挂有画作"
+      }
+    }
+  ],
+  "rezervace": [
+    {
+      "src": "img/foto/tanecnici-16.webp",
+      "sm": "img/foto/tanecnici-16-sm.webp",
+      "w": 1335,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      }
+    }
+  ],
+  "uvod_galerie": [
+    {
+      "src": "img/foto/folklor-02.webp",
+      "sm": "img/foto/folklor-02-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      }
+    },
+    {
+      "src": "img/foto/interier-05.webp",
+      "sm": "img/foto/interier-05-sm.webp",
+      "w": 2000,
+      "h": 1309,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      }
+    },
+    {
+      "src": "img/foto/jidlo-07.webp",
+      "sm": "img/foto/jidlo-07-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Krevety s omáčkou z krvavých pomerančů",
+        "en": "Prawns with blood orange sauce",
+        "de": "Garnelen mit Blutorangensauce",
+        "fr": "Crevettes à la sauce à l’orange sanguine",
+        "es": "Gambas con salsa de naranja sanguina",
+        "it": "Gamberi con salsa all’arancia rossa",
+        "zh": "鲜虾配血橙酱"
+      }
+    },
+    {
+      "src": "img/foto/tanecnici-09.webp",
+      "sm": "img/foto/tanecnici-09-sm.webp",
+      "w": 1335,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      }
+    },
+    {
+      "src": "img/foto/jidlo-05.webp",
+      "sm": "img/foto/jidlo-05-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Chřestový krém s vejcem",
+        "en": "Asparagus cream with egg",
+        "de": "Spargelcremesuppe mit Ei",
+        "fr": "Crème d’asperges à l’œuf",
+        "es": "Crema de espárragos con huevo",
+        "it": "Crema di asparagi con uovo",
+        "zh": "芦笋奶油浓汤配鸡蛋"
+      }
+    }
+  ],
+  "zahlavi": [
+    {
+      "src": "img/foto/folklor-01.webp",
+      "sm": "img/foto/folklor-01-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Chodsko",
+        "en": "Folk costumes – Chodsko region",
+        "de": "Volkstrachten – Region Chodsko",
+        "fr": "Costumes folkloriques – région Chodsko",
+        "es": "Trajes folclóricos – región de Chodsko",
+        "it": "Costumi folcloristici – regione Chodsko",
+        "zh": "民族服饰——霍德斯克地区"
+      },
+      "stranka": "predstaveni"
+    },
+    {
+      "src": "img/foto/folklor-05.webp",
+      "sm": "img/foto/folklor-05-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Staré Město (detail)",
+        "en": "Folk costumes – Staré Město region (detail)",
+        "de": "Volkstrachten – Region Staré Město (Detail)",
+        "fr": "Costumes folkloriques – région Staré Město (détail)",
+        "es": "Trajes folclóricos – región de Staré Město (detalle)",
+        "it": "Costumi folcloristici – regione Staré Město (dettaglio)",
+        "zh": "民族服饰——斯塔雷梅斯托地区（细节）"
+      },
+      "stranka": "sbirka"
+    },
+    {
+      "src": "img/foto/jidlo-12.webp",
+      "sm": "img/foto/jidlo-12-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Pečená masa -konfitované kachní stehno, marinovaný bůček, telecí roláda, červené zelí, karlovarský a bramboroví knedlík , bramboráček",
+        "en": "Roasted meats - confit duck leg, marinated pork belly, veal roulade, red cabbage, dumplings, potato pancakes",
+        "de": "Gebratene Fleischspezialitäten – confierte Entenkeule, marinierter Schweinebauch, Kalbsroulade, Rotkraut, Karlsbader und Kartoffelknödel, Kartoffelpuffer",
+        "fr": "Viandes rôties – cuisse de canard confite, poitrine de porc marinée, roulade de veau, chou rouge, knedlíky de Karlovy Vary et de pomme de terre, galette de pommes de terre",
+        "es": "Carnes asadas: muslo de pato confitado, panceta de cerdo marinada, rollo de ternera, col lombarda, albóndigas de Karlovy Vary y de patata, tortita de patata",
+        "it": "Arrosti misti: coscia d’anatra confit, pancetta di maiale marinata, rotolo di vitello, cavolo rosso, canederli di Karlovy Vary e di patate, frittella di patate",
+        "zh": "烤肉拼盘：油封鸭腿、腌制五花肉、小牛肉卷、红甘蓝、卡罗维发利面包团子和土豆团子、土豆饼"
+      },
+      "stranka": "menu"
+    },
+    {
+      "src": "img/foto/folklor-10.webp",
+      "sm": "img/foto/folklor-10-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "stranka": "galerie"
+    },
+    {
+      "src": "img/foto/interier-05.webp",
+      "sm": "img/foto/interier-05-sm.webp",
+      "w": 2000,
+      "h": 1309,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "stranka": "balicky"
+    },
+    {
+      "src": "img/foto/interier-06.webp",
+      "sm": "img/foto/interier-06-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "stranka": "rezervace"
+    },
+    {
+      "src": "img/foto/dum-02.webp",
+      "sm": "img/foto/dum-02-sm.webp",
+      "w": 2000,
+      "h": 1394,
+      "alt": {
+        "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
+        "en": "Entrance to Restaurant Michal, Náprstkova 8",
+        "de": "Eingang zum Restaurant Michal, Náprstkova 8",
+        "fr": "Entrée du restaurant Michal, Náprstkova 8",
+        "es": "Entrada del restaurante Michal, Náprstkova 8",
+        "it": "Ingresso del ristorante Michal, Náprstkova 8",
+        "zh": "米哈尔餐厅入口，Náprstkova 8"
+      },
+      "stranka": "kontakt"
+    }
+  ],
+  "galerie": [
+    {
+      "src": "img/foto/tanecnici-01.webp",
+      "sm": "img/foto/tanecnici-01-sm.webp",
+      "w": 2000,
+      "h": 1325,
+      "alt": {
+        "cs": "Kroje – region Vlčnov",
+        "en": "Folk costumes – Vlčnov region",
+        "de": "Volkstrachten – Region Vlčnov",
+        "fr": "Costumes folkloriques – région Vlčnov",
+        "es": "Trajes folclóricos – región de Vlčnov",
+        "it": "Costumi folcloristici – regione Vlčnov",
+        "zh": "民族服饰——夫尔奇诺夫地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-02.webp",
+      "sm": "img/foto/tanecnici-02-sm.webp",
+      "w": 2000,
+      "h": 1402,
+      "alt": {
+        "cs": "Cimbálová muzika Alexandra Vrábela",
+        "en": "Dulcimer band of Alexandr Vrábel",
+        "de": "Zimbalkapelle von Alexandr Vrábel",
+        "fr": "Orchestre de cymbalum d’Alexandr Vrábel",
+        "es": "Orquesta de címbalo de Alexandr Vrábel",
+        "it": "Orchestra di cimbalom di Alexandr Vrábel",
+        "zh": "亚历山大·弗拉贝尔的钦巴龙乐队"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-03.webp",
+      "sm": "img/foto/tanecnici-03-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Tanečníci v krojích – region Staré Město a jihočeská Blata",
+        "en": "Dancers in folk costumes – Staré Město and South Bohemian Blata regions",
+        "de": "Tänzer in Volkstrachten – Region Staré Město und Südböhmisches Blata",
+        "fr": "Danseurs en costumes folkloriques – régions de Staré Město et de Blata en Bohême du Sud",
+        "es": "Bailarines con trajes folclóricos – regiones de Staré Město y Blata (Bohemia del Sur)",
+        "it": "Ballerini in costumi folcloristici – regioni di Staré Město e Blata (Boemia meridionale)",
+        "zh": "身着民族服饰的舞者——斯塔雷梅斯托和南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-04.webp",
+      "sm": "img/foto/tanecnici-04-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-05.webp",
+      "sm": "img/foto/tanecnici-05-sm.webp",
+      "w": 1486,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-06.webp",
+      "sm": "img/foto/tanecnici-06-sm.webp",
+      "w": 2000,
+      "h": 1501,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-07.webp",
+      "sm": "img/foto/tanecnici-07-sm.webp",
+      "w": 2000,
+      "h": 1786,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-08.webp",
+      "sm": "img/foto/tanecnici-08-sm.webp",
+      "w": 2000,
+      "h": 1918,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-09.webp",
+      "sm": "img/foto/tanecnici-09-sm.webp",
+      "w": 1335,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-10.webp",
+      "sm": "img/foto/tanecnici-10-sm.webp",
+      "w": 2000,
+      "h": 1684,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-11.webp",
+      "sm": "img/foto/tanecnici-11-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-12.webp",
+      "sm": "img/foto/tanecnici-12-sm.webp",
+      "w": 1335,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-13.webp",
+      "sm": "img/foto/tanecnici-13-sm.webp",
+      "w": 2000,
+      "h": 1701,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-14.webp",
+      "sm": "img/foto/tanecnici-14-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-15.webp",
+      "sm": "img/foto/tanecnici-15-sm.webp",
+      "w": 1398,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/tanecnici-16.webp",
+      "sm": "img/foto/tanecnici-16-sm.webp",
+      "w": 1335,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region jihočeská Blata",
+        "en": "Folk costumes – South Bohemian Blata region",
+        "de": "Volkstrachten – Region Südböhmisches Blata",
+        "fr": "Costumes folkloriques – région Blata en Bohême du Sud",
+        "es": "Trajes folclóricos – región de Blata (Bohemia del Sur)",
+        "it": "Costumi folcloristici – regione Blata (Boemia meridionale)",
+        "zh": "民族服饰——南波西米亚布拉塔地区"
+      },
+      "kat": "predstaveni"
+    },
+    {
+      "src": "img/foto/folklor-01.webp",
+      "sm": "img/foto/folklor-01-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Chodsko",
+        "en": "Folk costumes – Chodsko region",
+        "de": "Volkstrachten – Region Chodsko",
+        "fr": "Costumes folkloriques – région Chodsko",
+        "es": "Trajes folclóricos – región de Chodsko",
+        "it": "Costumi folcloristici – regione Chodsko",
+        "zh": "民族服饰——霍德斯克地区"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-02.webp",
+      "sm": "img/foto/folklor-02-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Staré Město",
+        "en": "Folk costumes – Staré Město region",
+        "de": "Volkstrachten – Region Staré Město",
+        "fr": "Costumes folkloriques – région Staré Město",
+        "es": "Trajes folclóricos – región de Staré Město",
+        "it": "Costumi folcloristici – regione Staré Město",
+        "zh": "民族服饰——斯塔雷梅斯托地区"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-03.webp",
+      "sm": "img/foto/folklor-03-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Detva",
+        "en": "Folk costumes – Detva region",
+        "de": "Volkstrachten – Region Detva",
+        "fr": "Costumes folkloriques – région Detva",
+        "es": "Trajes folclóricos – región de Detva",
+        "it": "Costumi folcloristici – regione Detva",
+        "zh": "民族服饰——杰特瓦地区"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-04.webp",
+      "sm": "img/foto/folklor-04-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Chodsko (podzimní kroj)",
+        "en": "Folk costumes – Chodsko region (autumn costume)",
+        "de": "Volkstrachten – Region Chodsko (Herbsttracht)",
+        "fr": "Costumes folkloriques – région Chodsko (costume d’automne)",
+        "es": "Trajes folclóricos – región de Chodsko (traje de otoño)",
+        "it": "Costumi folcloristici – regione Chodsko (costume autunnale)",
+        "zh": "民族服饰——霍德斯克地区（秋季服饰）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-05.webp",
+      "sm": "img/foto/folklor-05-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Kroje – region Staré Město (detail)",
+        "en": "Folk costumes – Staré Město region (detail)",
+        "de": "Volkstrachten – Region Staré Město (Detail)",
+        "fr": "Costumes folkloriques – région Staré Město (détail)",
+        "es": "Trajes folclóricos – región de Staré Město (detalle)",
+        "it": "Costumi folcloristici – regione Staré Město (dettaglio)",
+        "zh": "民族服饰——斯塔雷梅斯托地区（细节）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-06.webp",
+      "sm": "img/foto/folklor-06-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Staré Město (detail šátků)",
+        "en": "Folk costumes – Staré Město region (headscarves detail)",
+        "de": "Volkstrachten – Region Staré Město (Detail der Kopftücher)",
+        "fr": "Costumes folkloriques – région Staré Město (détail des foulards)",
+        "es": "Trajes folclóricos – región de Staré Město (detalle de los pañuelos)",
+        "it": "Costumi folcloristici – regione Staré Město (dettaglio dei foulard)",
+        "zh": "民族服饰——斯塔雷梅斯托地区（头巾细节）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-07.webp",
+      "sm": "img/foto/folklor-07-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Kroje – region Detva (detail)",
+        "en": "Folk costumes – Detva region (detail)",
+        "de": "Volkstrachten – Region Detva (Detail)",
+        "fr": "Costumes folkloriques – région Detva (détail)",
+        "es": "Trajes folclóricos – región de Detva (detalle)",
+        "it": "Costumi folcloristici – regione Detva (dettaglio)",
+        "zh": "民族服饰——杰特瓦地区（细节）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-08.webp",
+      "sm": "img/foto/folklor-08-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Folklórní kroje",
+        "en": "Folk costumes",
+        "de": "Volkstrachten",
+        "fr": "Costumes folkloriques",
+        "es": "Trajes folclóricos",
+        "it": "Costumi folcloristici",
+        "zh": "民族服饰"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-09.webp",
+      "sm": "img/foto/folklor-09-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-10.webp",
+      "sm": "img/foto/folklor-10-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-11.webp",
+      "sm": "img/foto/folklor-11-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-12.webp",
+      "sm": "img/foto/folklor-12-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-13.webp",
+      "sm": "img/foto/folklor-13-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-14.webp",
+      "sm": "img/foto/folklor-14-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/folklor-15.webp",
+      "sm": "img/foto/folklor-15-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Happening „Cimbály na ulicích“",
+        "en": "“Cimbály na ulicích” happening",
+        "de": "Happening „Cimbály na ulicích“ (Zimbeln auf den Straßen)",
+        "fr": "Happening « Cimbály na ulicích » (cymbalums dans les rues)",
+        "es": "Happening «Cimbály na ulicích» (címbalos en las calles)",
+        "it": "Happening «Cimbály na ulicích» (cimbalom per le strade)",
+        "zh": "街头活动“Cimbály na ulicích”（街头钦巴龙）"
+      },
+      "kat": "folklor"
+    },
+    {
+      "src": "img/foto/interier-01.webp",
+      "sm": "img/foto/interier-01-sm.webp",
+      "w": 2000,
+      "h": 1209,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-02.webp",
+      "sm": "img/foto/interier-02-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-03.webp",
+      "sm": "img/foto/interier-03-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-04.webp",
+      "sm": "img/foto/interier-04-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-05.webp",
+      "sm": "img/foto/interier-05-sm.webp",
+      "w": 2000,
+      "h": 1309,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-06.webp",
+      "sm": "img/foto/interier-06-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal",
+        "en": "Interior of Restaurant Michal",
+        "de": "Innenraum des Restaurants Michal",
+        "fr": "Intérieur du restaurant Michal",
+        "es": "Interior del restaurante Michal",
+        "it": "Interno del ristorante Michal",
+        "zh": "米哈尔餐厅内部"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-07.webp",
+      "sm": "img/foto/interier-07-sm.webp",
+      "w": 2000,
+      "h": 1201,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal s obrazy",
+        "en": "Interior of Restaurant Michal with paintings",
+        "de": "Innenraum des Restaurants Michal mit Gemälden",
+        "fr": "Intérieur du restaurant Michal avec des tableaux",
+        "es": "Interior del restaurante Michal con cuadros",
+        "it": "Interno del ristorante Michal con quadri",
+        "zh": "米哈尔餐厅内部，墙上挂有画作"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/interier-08.webp",
+      "sm": "img/foto/interier-08-sm.webp",
+      "w": 2000,
+      "h": 1097,
+      "alt": {
+        "cs": "Interiér Restaurantu Michal s obrazy",
+        "en": "Interior of Restaurant Michal with paintings",
+        "de": "Innenraum des Restaurants Michal mit Gemälden",
+        "fr": "Intérieur du restaurant Michal avec des tableaux",
+        "es": "Interior del restaurante Michal con cuadros",
+        "it": "Interno del ristorante Michal con quadri",
+        "zh": "米哈尔餐厅内部，墙上挂有画作"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/dum-01.webp",
+      "sm": "img/foto/dum-01-sm.webp",
+      "w": 2000,
+      "h": 1185,
+      "alt": {
+        "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
+        "en": "Entrance to Restaurant Michal, Náprstkova 8",
+        "de": "Eingang zum Restaurant Michal, Náprstkova 8",
+        "fr": "Entrée du restaurant Michal, Náprstkova 8",
+        "es": "Entrada del restaurante Michal, Náprstkova 8",
+        "it": "Ingresso del ristorante Michal, Náprstkova 8",
+        "zh": "米哈尔餐厅入口，Náprstkova 8"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/dum-02.webp",
+      "sm": "img/foto/dum-02-sm.webp",
+      "w": 2000,
+      "h": 1394,
+      "alt": {
+        "cs": "Vchod do Restaurantu Michal, Náprstkova 8",
+        "en": "Entrance to Restaurant Michal, Náprstkova 8",
+        "de": "Eingang zum Restaurant Michal, Náprstkova 8",
+        "fr": "Entrée du restaurant Michal, Náprstkova 8",
+        "es": "Entrada del restaurante Michal, Náprstkova 8",
+        "it": "Ingresso del ristorante Michal, Náprstkova 8",
+        "zh": "米哈尔餐厅入口，Náprstkova 8"
+      },
+      "kat": "interier"
+    },
+    {
+      "src": "img/foto/jidlo-01.webp",
+      "sm": "img/foto/jidlo-01-sm.webp",
+      "w": 2000,
+      "h": 1335,
+      "alt": {
+        "cs": "Košíček z lineckého těsta s krémem z bílé čokolády a tvarohu, zdobený ovocem",
+        "en": "shortbread tart filled with sweet cottage cheese and white chocolate garnished with fresh fruits",
+        "de": "Mürbeteig-Törtchen mit Creme aus weißer Schokolade und Quark, mit Früchten garniert",
+        "fr": "Tartelette sablée à la crème de chocolat blanc et fromage frais, décorée de fruits",
+        "es": "Cestita de masa quebrada con crema de chocolate blanco y requesón, decorada con fruta",
+        "it": "Cestino di pasta frolla con crema al cioccolato bianco e ricotta, decorato con frutta",
+        "zh": "酥皮小塔，配白巧克力凝乳奶油，点缀水果"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-02.webp",
+      "sm": "img/foto/jidlo-02-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Pistáciový dort",
+        "en": "Pistachio cake",
+        "de": "Pistazientorte",
+        "fr": "Gâteau à la pistache",
+        "es": "Tarta de pistacho",
+        "it": "Torta al pistacchio",
+        "zh": "开心果蛋糕"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-03.webp",
+      "sm": "img/foto/jidlo-03-sm.webp",
+      "w": 2000,
+      "h": 1334,
+      "alt": {
+        "cs": "Rybí cevish",
+        "en": "Fish ceviche",
+        "de": "Fisch-Ceviche",
+        "fr": "Ceviche de poisson",
+        "es": "Ceviche de pescado",
+        "it": "Ceviche di pesce",
+        "zh": "鱼肉酸橘汁腌鱼"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-04.webp",
+      "sm": "img/foto/jidlo-04-sm.webp",
+      "w": 2000,
+      "h": 1505,
+      "alt": {
+        "cs": "Rybí carpaccio",
+        "en": "Fish carpaccio",
+        "de": "Fisch-Carpaccio",
+        "fr": "Carpaccio de poisson",
+        "es": "Carpaccio de pescado",
+        "it": "Carpaccio di pesce",
+        "zh": "鱼肉生鱼片"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-05.webp",
+      "sm": "img/foto/jidlo-05-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Chřestový krém s vejcem",
+        "en": "Asparagus cream with egg",
+        "de": "Spargelcremesuppe mit Ei",
+        "fr": "Crème d’asperges à l’œuf",
+        "es": "Crema de espárragos con huevo",
+        "it": "Crema di asparagi con uovo",
+        "zh": "芦笋奶油浓汤配鸡蛋"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-06.webp",
+      "sm": "img/foto/jidlo-06-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Zapečený lilek se sýrem a rajčaty",
+        "en": "Baked aubergine with cheese and tomatoes",
+        "de": "Überbackene Aubergine mit Käse und Tomaten",
+        "fr": "Aubergine gratinée au fromage et aux tomates",
+        "es": "Berenjena gratinada con queso y tomates",
+        "it": "Melanzana gratinata con formaggio e pomodori",
+        "zh": "芝士番茄焗茄子"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-07.webp",
+      "sm": "img/foto/jidlo-07-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Krevety s omáčkou z krvavých pomerančů",
+        "en": "Prawns with blood orange sauce",
+        "de": "Garnelen mit Blutorangensauce",
+        "fr": "Crevettes à la sauce à l’orange sanguine",
+        "es": "Gambas con salsa de naranja sanguina",
+        "it": "Gamberi con salsa all’arancia rossa",
+        "zh": "鲜虾配血橙酱"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-08.webp",
+      "sm": "img/foto/jidlo-08-sm.webp",
+      "w": 2000,
+      "h": 1360,
+      "alt": {
+        "cs": "Bramborová polévka s houbami",
+        "en": "Potato soup with mushrooms",
+        "de": "Kartoffelsuppe mit Pilzen",
+        "fr": "Soupe de pommes de terre aux champignons",
+        "es": "Sopa de patata con setas",
+        "it": "Zuppa di patate con funghi",
+        "zh": "蘑菇土豆汤"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-09.webp",
+      "sm": "img/foto/jidlo-09-sm.webp",
+      "w": 1608,
+      "h": 2000,
+      "alt": {
+        "cs": "Smažené kousky ryby a zeleniny",
+        "en": "Fried pieces of fish and vegetables",
+        "de": "Frittierte Fisch- und Gemüsestücke",
+        "fr": "Morceaux de poisson et de légumes frits",
+        "es": "Trozos de pescado y verduras fritos",
+        "it": "Pezzi di pesce e verdure fritti",
+        "zh": "炸鱼块和炸蔬菜"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-10.webp",
+      "sm": "img/foto/jidlo-10-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Hráškovo - chřestové risotto s krevetou",
+        "en": "Pea - asparagus risotto with shrimp",
+        "de": "Erbsen-Spargel-Risotto mit Garnele",
+        "fr": "Risotto aux petits pois et asperges avec crevette",
+        "es": "Risotto de guisantes y espárragos con gamba",
+        "it": "Risotto con piselli e asparagi e gambero",
+        "zh": "豌豆芦笋烩饭配大虾"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-11.webp",
+      "sm": "img/foto/jidlo-11-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Plněná taštička kachním masem, pyré z červeného zelí",
+        "en": "Stuffed duck meat pouch, red cabbage puree",
+        "de": "Mit Entenfleisch gefüllte Teigtasche, Rotkohlpüree",
+        "fr": "Chausson farci à la viande de canard, purée de chou rouge",
+        "es": "Empanadilla rellena de pato, puré de col lombarda",
+        "it": "Fagottino ripieno di carne d’anatra, purea di cavolo rosso",
+        "zh": "鸭肉馅饺子，配红甘蓝泥"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-12.webp",
+      "sm": "img/foto/jidlo-12-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Pečená masa -konfitované kachní stehno, marinovaný bůček, telecí roláda, červené zelí, karlovarský a bramboroví knedlík , bramboráček",
+        "en": "Roasted meats - confit duck leg, marinated pork belly, veal roulade, red cabbage, dumplings, potato pancakes",
+        "de": "Gebratene Fleischspezialitäten – confierte Entenkeule, marinierter Schweinebauch, Kalbsroulade, Rotkraut, Karlsbader und Kartoffelknödel, Kartoffelpuffer",
+        "fr": "Viandes rôties – cuisse de canard confite, poitrine de porc marinée, roulade de veau, chou rouge, knedlíky de Karlovy Vary et de pomme de terre, galette de pommes de terre",
+        "es": "Carnes asadas: muslo de pato confitado, panceta de cerdo marinada, rollo de ternera, col lombarda, albóndigas de Karlovy Vary y de patata, tortita de patata",
+        "it": "Arrosti misti: coscia d’anatra confit, pancetta di maiale marinata, rotolo di vitello, cavolo rosso, canederli di Karlovy Vary e di patate, frittella di patate",
+        "zh": "烤肉拼盘：油封鸭腿、腌制五花肉、小牛肉卷、红甘蓝、卡罗维发利面包团子和土豆团子、土豆饼"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-13.webp",
+      "sm": "img/foto/jidlo-13-sm.webp",
+      "w": 2000,
+      "h": 1333,
+      "alt": {
+        "cs": "Marinovaná vepřová žebra v černém pivě a bylinkách",
+        "en": "Pork ribs with herbs marinated on black beer",
+        "de": "In dunklem Bier und Kräutern marinierte Schweinerippchen",
+        "fr": "Travers de porc marinés à la bière brune et aux herbes",
+        "es": "Costillas de cerdo marinadas en cerveza negra y hierbas",
+        "it": "Costine di maiale marinate in birra scura ed erbe aromatiche",
+        "zh": "黑啤香草腌猪肋排"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-14.webp",
+      "sm": "img/foto/jidlo-14-sm.webp",
+      "w": 1333,
+      "h": 2000,
+      "alt": {
+        "cs": "Grilovaná masa - Kuřecí prso, vepřová panenka, hovězí Ryb- eye steak, pyré ze žluté mrkve a květáku, brokolice, chřest, telecí demi- glace",
+        "en": "Grilled meats - Chicken breast, pork tenderloin, beef fish-eye steak, yellow carrot and cauliflower puree, broccoli, asparagus, veal demi-glace",
+        "de": "Gegrillte Fleischspezialitäten – Hähnchenbrust, Schweinefilet, Rib-Eye-Steak vom Rind, Püree aus gelben Karotten und Blumenkohl, Brokkoli, Spargel, Kalbs-Demi-Glace",
+        "fr": "Viandes grillées – blanc de poulet, filet de porc, steak rib-eye de bœuf, purée de carottes jaunes et de chou-fleur, brocoli, asperges, demi-glace de veau",
+        "es": "Carnes a la parrilla: pechuga de pollo, solomillo de cerdo, entrecot rib-eye de ternera, puré de zanahoria amarilla y coliflor, brócoli, espárragos, demiglace de ternera",
+        "it": "Grigliata di carni: petto di pollo, filetto di maiale, rib-eye di manzo, purea di carote gialle e cavolfiore, broccoli, asparagi, demi-glace di vitello",
+        "zh": "烤肉拼盘：鸡胸肉、猪里脊、牛肋眼牛排、黄胡萝卜花椰菜泥、西兰花、芦笋、小牛肉浓汁"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-15.webp",
+      "sm": "img/foto/jidlo-15-sm.webp",
+      "w": 2000,
+      "h": 1246,
+      "alt": {
+        "cs": "Pečená kachna s červaným zelím s jablky",
+        "en": "Baked duck, red cabbage with apples, bread dumplings",
+        "de": "Entenbraten mit Rotkraut und Äpfeln",
+        "fr": "Canard rôti avec chou rouge aux pommes",
+        "es": "Pato asado con col lombarda y manzanas",
+        "it": "Anatra arrosto con cavolo rosso e mele",
+        "zh": "烤鸭配苹果红甘蓝"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-16.webp",
+      "sm": "img/foto/jidlo-16-sm.webp",
+      "w": 2000,
+      "h": 1334,
+      "alt": {
+        "cs": "Český talíř se dvěma druhy zelí a dvěma druhy knedlíků (pečené vepřové, uzená domácí šunka, pečená kachna)",
+        "en": "Czech plate (baked pork, homemade smoked ham, baked duck) with two kinds of cabbage and dumplings)",
+        "de": "Tschechischer Teller mit zwei Sorten Kraut und zwei Sorten Knödeln (Schweinebraten, hausgeräucherter Schinken, Entenbraten)",
+        "fr": "Assiette tchèque avec deux sortes de chou et deux sortes de knedlíky (rôti de porc, jambon fumé maison, canard rôti)",
+        "es": "Plato checo con dos tipos de col y dos tipos de albóndigas (cerdo asado, jamón ahumado casero, pato asado)",
+        "it": "Piatto ceco con due tipi di cavolo e due tipi di canederli (arrosto di maiale, prosciutto affumicato della casa, anatra arrosto)",
+        "zh": "捷克拼盘，配两种酸菜和两种面包团子（烤猪肉、自制烟熏火腿、烤鸭）"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-17.webp",
+      "sm": "img/foto/jidlo-17-sm.webp",
+      "w": 2000,
+      "h": 1355,
+      "alt": {
+        "cs": "Vepřové koleno pečené na černém pivě s křenem, hořčicí a zelným salátem",
+        "en": "Pork knee baked in dark beer with horseradish, mustard and coleslaw salad",
+        "de": "In dunklem Bier gebackene Schweinshaxe mit Meerrettich, Senf und Krautsalat",
+        "fr": "Jarret de porc rôti à la bière brune, avec raifort, moutarde et salade de chou",
+        "es": "Codillo de cerdo asado en cerveza negra con rábano picante, mostaza y ensalada de col",
+        "it": "Stinco di maiale al forno con birra scura, con rafano, senape e insalata di cavolo",
+        "zh": "黑啤烤猪肘，配辣根、芥末和卷心菜沙拉"
+      },
+      "kat": "jidlo"
+    },
+    {
+      "src": "img/foto/jidlo-18.webp",
+      "sm": "img/foto/jidlo-18-sm.webp",
+      "w": 1736,
+      "h": 2000,
+      "alt": {
+        "cs": "Variace předkrmů - telecí tataráček, grilovaný lilek plněný čerstvým sýrem, kachní rilet s cibulovou marmeládou, konfitovaný husí žaludek",
+        "en": "Variations of appetizers - veal tartare, grilled eggplant stuffed with fresh cheese, duck rillet with onion marmalade, confit foie gras",
+        "de": "Vorspeisenvariation – Kalbstatar, gegrillte Aubergine mit Frischkäsefüllung, Entenrillette mit Zwiebelmarmelade, confierte Gänsemägen",
+        "fr": "Variation d’entrées – tartare de veau, aubergine grillée farcie au fromage frais, rillettes de canard à la marmelade d’oignons, gésiers d’oie confits",
+        "es": "Variación de entrantes: tartar de ternera, berenjena a la parrilla rellena de queso fresco, rillettes de pato con mermelada de cebolla, mollejas de ganso confitadas",
+        "it": "Variazione di antipasti: tartare di vitello, melanzana grigliata ripiena di formaggio fresco, rillette d’anatra con marmellata di cipolle, ventrigli d’oca confit",
+        "zh": "开胃菜拼盘：小牛肉鞑靼、鲜奶酪馅烤茄子、鸭肉酱配洋葱果酱、油封鹅胗"
+      },
+      "kat": "jidlo"
+    }
+  ],
+  "kategorie": [
+    {
+      "id": "predstaveni",
+      "nazev": {
+        "cs": "Tanečníci a muzika",
+        "en": "Dancers & musicians",
+        "de": "Tänzer & Musiker",
+        "fr": "Danseurs et musiciens",
+        "es": "Bailarines y músicos",
+        "it": "Ballerini e musicisti",
+        "zh": "舞者与乐手"
+      }
+    },
+    {
+      "id": "folklor",
+      "nazev": {
+        "cs": "Folklór a kroje",
+        "en": "Folklore & costumes",
+        "de": "Folklore & Trachten",
+        "fr": "Folklore et costumes",
+        "es": "Folclore y trajes",
+        "it": "Folclore e costumi",
+        "zh": "民俗与服饰"
+      }
+    },
+    {
+      "id": "interier",
+      "nazev": {
+        "cs": "Interiér",
+        "en": "Interior",
+        "de": "Interieur",
+        "fr": "Intérieur",
+        "es": "Interior",
+        "it": "Interni",
+        "zh": "餐厅内景"
+      }
+    },
+    {
+      "id": "jidlo",
+      "nazev": {
+        "cs": "Jídlo",
+        "en": "Food",
+        "de": "Speisen",
+        "fr": "Cuisine",
+        "es": "Comida",
+        "it": "Cucina",
+        "zh": "美食"
+      }
+    }
+  ]
 }
