@@ -239,6 +239,7 @@ def build():
         alts = {l: url(page, l, extra) for l in LANGS}
         env.filters['nb'] = lambda s: nb(s, lang)
         env.filters['t'] = lambda v: tr(v, lang)
+        env.cache.clear()  # makra (img) si jinak pamatují filtr prvního jazyka
         env.filters['odstavce'] = odstavce
         ctx = dict(lang=lang, T=TT, U=TT['ui'], page=page, rel=rel, alts=alts, hreflang=HREFLANG[lang], og_locale=OG_LOCALE[lang])
         ctx.update(kw)
