@@ -498,7 +498,7 @@
   },
   {
     "slug": "firemni-vecirky",
-    "skryty": true,
+    "skryty": false,
     "foto": {
       "src": "img/foto/interier-06.webp",
       "sm": "img/foto/interier-06-sm.webp",
