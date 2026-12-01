@@ -41,7 +41,8 @@
         "povinne": "Vyplňte prosím všechna povinná pole.",
         "email": "E-mailová adresa nevypadá správně.",
         "souhlas": "Pro odeslání je potřeba souhlas se zpracováním osobních údajů.",
-        "odeslani": "Odeslání se nepovedlo. Zkuste to prosím znovu, nebo nám zavolejte."
+        "odeslani": "Odeslání se nepovedlo. Zkuste to prosím znovu, nebo nám zavolejte.",
+        "blok": "Na tento termín už rezervace ani poptávky nepřijímáme. Vyberte prosím jiné datum."
       },
       "f": {
         "jmeno": "Jméno",
@@ -308,7 +309,8 @@
         "povinne": "Bitte füllen Sie alle Pflichtfelder aus.",
         "email": "Die E-Mail-Adresse scheint nicht korrekt zu sein.",
         "souhlas": "Zum Absenden benötigen wir Ihre Einwilligung in die Verarbeitung personenbezogener Daten.",
-        "odeslani": "Das Senden ist leider fehlgeschlagen. Bitte versuchen Sie es erneut oder rufen Sie uns an."
+        "odeslani": "Das Senden ist leider fehlgeschlagen. Bitte versuchen Sie es erneut oder rufen Sie uns an.",
+        "blok": "Für diesen Termin nehmen wir keine Reservierungen oder Anfragen mehr entgegen. Bitte wählen Sie ein anderes Datum."
       },
       "f": {
         "jmeno": "Vorname",
@@ -575,7 +577,8 @@
         "povinne": "Please fill in all required fields.",
         "email": "The e-mail address doesn't look right.",
         "souhlas": "Please give your consent to the processing of personal data before sending.",
-        "odeslani": "Sorry, your message could not be sent. Please try again or give us a call."
+        "odeslani": "Sorry, your message could not be sent. Please try again or give us a call.",
+        "blok": "We are no longer taking reservations or enquiries for this date. Please choose another date."
       },
       "f": {
         "jmeno": "First name",
@@ -842,7 +845,8 @@
         "povinne": "Por favor, rellene todos los campos obligatorios.",
         "email": "La dirección de correo electrónico no parece correcta.",
         "souhlas": "Para enviar el formulario es necesario su consentimiento para el tratamiento de los datos personales.",
-        "odeslani": "No se ha podido enviar. Por favor, inténtelo de nuevo o llámenos."
+        "odeslani": "No se ha podido enviar. Por favor, inténtelo de nuevo o llámenos.",
+        "blok": "Para esta fecha ya no aceptamos reservas ni consultas. Por favor, elija otra fecha."
       },
       "f": {
         "jmeno": "Nombre",
@@ -1109,7 +1113,8 @@
         "povinne": "Merci de remplir tous les champs obligatoires.",
         "email": "L’adresse e-mail ne semble pas valide.",
         "souhlas": "Votre consentement au traitement des données personnelles est nécessaire pour l’envoi.",
-        "odeslani": "L’envoi a échoué. Veuillez réessayer ou nous appeler."
+        "odeslani": "L’envoi a échoué. Veuillez réessayer ou nous appeler.",
+        "blok": "Nous n’acceptons plus de réservations ni de demandes pour cette date. Veuillez choisir une autre date."
       },
       "f": {
         "jmeno": "Prénom",
@@ -1376,7 +1381,8 @@
         "povinne": "La preghiamo di compilare tutti i campi obbligatori.",
         "email": "L'indirizzo e-mail non sembra corretto.",
         "souhlas": "Per l'invio è necessario il consenso al trattamento dei dati personali.",
-        "odeslani": "Invio non riuscito. La preghiamo di riprovare o di contattarci telefonicamente."
+        "odeslani": "Invio non riuscito. La preghiamo di riprovare o di contattarci telefonicamente.",
+        "blok": "Per questa data non accettiamo più prenotazioni né richieste. La preghiamo di scegliere un'altra data."
       },
       "f": {
         "jmeno": "Nome",
@@ -1643,7 +1649,8 @@
         "povinne": "请填写所有必填项。",
         "email": "电子邮箱地址格式似乎不正确。",
         "souhlas": "提交前，请同意我们处理您的个人信息。",
-        "odeslani": "发送失败，请重试或致电我们。"
+        "odeslani": "发送失败，请重试或致电我们。",
+        "blok": "该日期已不再接受预订或咨询，请选择其他日期。"
       },
       "f": {
         "jmeno": "名",

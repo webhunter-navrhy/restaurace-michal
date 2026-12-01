@@ -168,6 +168,8 @@
         const bad = el.type === 'checkbox' ? !el.checked : !String(el.value).trim();
         if (bad) return err(el.type === 'checkbox' ? E.souhlas : E.povinne, el);
       }
+      const dt = form.elements.datum;
+      if (dt && dt.value && (RM.blok || []).includes(dt.value)) return err(E.blok, dt);
       const em = form.elements.email;
       if (em && em.value && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em.value.trim())) return err(E.email, em);
       const fd = new FormData(form), fields = {};

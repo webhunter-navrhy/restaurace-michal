@@ -133,7 +133,7 @@
   <button class="lb-n" type="button" aria-label="→">{{ ic('right') }}</button>
   <p></p>
 </div>
-<script>window.RM = {{ {'api': SITE.formular.api, 'id': SITE.formular.id, 'lang': lang, 'err': U.form_chyba, 'sending': U.odesilam}|tojson }};</script>
+<script>window.RM = {{ {'api': SITE.formular.api, 'id': SITE.formular.id, 'lang': lang, 'err': U.form_chyba, 'sending': U.odesilam, 'blok': SITE.formular.blokovana_data|default([])}|tojson }};</script>
 <script src="{{ B }}assets/js/web.js?v={{ V.js }}" defer></script>
 </body>
 </html>
