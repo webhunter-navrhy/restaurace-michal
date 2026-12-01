@@ -20,6 +20,7 @@
         <div><dt>{{ P.cena }}</dt><dd>{{ (b.cena|t) or U.cena_na_dotaz }}</dd></div>
         {% if b.kapacita|t %}<div><dt>{{ P.kapacita }}</dt><dd>{{ b.kapacita|t }}</dd></div>{% endif %}
       </dl>
+      {% if b.vyprodano %}<p class="note" style="margin-top:1.2rem"><strong>{{ P.vyprodano }}</strong></p>{% else %}
       <h3 style="margin-bottom:1.2rem">{{ P.poptat_h }}</h3>
       <div class="formbox">
       <form class="form" data-form="balicek" data-listing='{{ {"id": b.slug, "title": b.nazev|t, "url": DOM ~ "/" ~ rel}|tojson }}' novalidate>
@@ -36,6 +37,7 @@
       </form>
       <div class="form-ok">{{ ic('check') }}<h3>{{ U.f.dekujeme_h }}</h3><p>{{ U.f.dekujeme_balicek|nb }}</p></div>
       </div>
+      {% endif %}
     </aside>
   </div>
 </section>

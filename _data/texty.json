@@ -230,7 +230,8 @@
       "cena": "Cena",
       "kapacita": "Kapacita",
       "poptat_h": "Nezávazná poptávka",
-      "odeslat": "Odeslat poptávku"
+      "odeslat": "Odeslat poptávku",
+      "vyprodano": "Tento balíček je vyprodaný, objednávky už nepřijímáme."
     },
     "rezervace": {
       "title": "Rezervace stolu | Restaurant Michal Praha 1",
@@ -496,7 +497,8 @@
       "cena": "Preis",
       "kapacita": "Kapazität",
       "poptat_h": "Unverbindliche Anfrage",
-      "odeslat": "Anfrage senden"
+      "odeslat": "Anfrage senden",
+      "vyprodano": "Dieses Paket ist ausverkauft, Bestellungen sind nicht mehr möglich."
     },
     "rezervace": {
       "title": "Tischreservierung | Restaurant Michal Prag 1",
@@ -762,7 +764,8 @@
       "cena": "Price",
       "kapacita": "Capacity",
       "poptat_h": "No-obligation enquiry",
-      "odeslat": "Send enquiry"
+      "odeslat": "Send enquiry",
+      "vyprodano": "This package is sold out and we are no longer taking orders."
     },
     "rezervace": {
       "title": "Book a Table | Restaurant Michal Prague 1",
@@ -1028,7 +1031,8 @@
       "cena": "Precio",
       "kapacita": "Capacidad",
       "poptat_h": "Solicitud sin compromiso",
-      "odeslat": "Enviar solicitud"
+      "odeslat": "Enviar solicitud",
+      "vyprodano": "Este paquete está agotado y ya no aceptamos pedidos."
     },
     "rezervace": {
       "title": "Reservar mesa | Restaurant Michal Praga 1",
@@ -1294,7 +1298,8 @@
       "cena": "Prix",
       "kapacita": "Capacité",
       "poptat_h": "Demande sans engagement",
-      "odeslat": "Envoyer la demande"
+      "odeslat": "Envoyer la demande",
+      "vyprodano": "Ce forfait est épuisé, nous n’acceptons plus de commandes."
     },
     "rezervace": {
       "title": "Réserver une table | Restaurant Michal Prague 1",
@@ -1560,7 +1565,8 @@
       "cena": "Prezzo",
       "kapacita": "Capienza",
       "poptat_h": "Richiesta senza impegno",
-      "odeslat": "Invia la richiesta"
+      "odeslat": "Invia la richiesta",
+      "vyprodano": "Questo pacchetto è esaurito, non accettiamo più ordini."
     },
     "rezervace": {
       "title": "Prenotazione tavolo | Restaurant Michal Praga 1",
@@ -1826,7 +1832,8 @@
       "cena": "价格",
       "kapacita": "容纳人数",
       "poptat_h": "免费咨询",
-      "odeslat": "提交咨询"
+      "odeslat": "提交咨询",
+      "vyprodano": "此套餐已售罄，不再接受预订。"
     },
     "rezervace": {
       "title": "预订餐桌 | 布拉格1区迈克尔餐厅",

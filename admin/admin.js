@@ -552,6 +552,7 @@ function vBalicky() {
       make: () => ({ slug: '', skryty: true, foto: { src: '' }, stitek: { cs: '' }, nazev: { cs: 'Nový balíček' }, perex: { cs: '' }, text: { cs: '' }, termin: { cs: '' }, cena: { cs: '' }, kapacita: { cs: '' }, polozky_nadpis: { cs: '' }, polozky: { cs: [] }, bloky: [], pozn: { cs: '' } }),
       body: (b, el, r) => el.append(
         fCheck(b, 'skryty', 'Skrýt na webu (balíček zatím nebude vidět)', r),
+        fCheck(b, 'vyprodano', 'Vyprodáno (balíček zůstane vidět, ale bez formuláře k objednání; napište do ceny „Vyprodáno“)', r),
         fT(b, 'nazev', 'Název', { on: r, ph: 'Silvestr 2026' }), fT(b, 'stitek', 'Štítek na fotce (nepovinné)', { ph: 'Novinka' }),
         fT(b, 'perex', 'Krátký popis (na kartě a nahoře na stránce)', { multi: true, rows: 2 }),
         fT(b, 'text', 'Text stránky balíčku', { multi: true, rows: 6, hint: 'Nový řádek = nový odstavec.' }),
