@@ -605,5 +605,81 @@
     },
     "fotky": [],
     "bloky": []
+  },
+  {
+    "slug": "vanocni-a-novorocni-vecirky-pro-firmy",
+    "skryty": true,
+    "foto": {
+      "src": ""
+    },
+    "stitek": {
+      "cs": "Pro firmy"
+    },
+    "nazev": {
+      "cs": "Vánoční a novoroční večírky pro firmy"
+    },
+    "perex": {
+      "cs": "Vánoční večírek do 23. 12. nebo novoroční v lednu. Klenutý sál u Karlova mostu pro až 120 hostů, prostory poskytneme zdarma."
+    },
+    "text": {
+      "cs": "Hledáte místo na vánoční nebo novoroční večírek, kde se vaši kolegové nebudou nudit? Klenutý sál Restaurant Michal v secesním domě na Starém Městě pojme až 120 hostů a leží pár kroků od Karlova mostu.\nProstory vám poskytneme zdarma. Platíte jen za večeři a nápoje, pivo, víno a nealko naléváme od 19:00 do 22:00 bez omezení.\nK večeři si můžete objednat živou cimbálovou muziku primáše Alexandra Vrábela s tanečníky v krojích. Tři hodiny lidových písní a tanců z Čech, Moravy a Slovenska. Program je interaktivní: hudebníci zapojují i publikum, takže se vaši kolegové nebudou jen dívat. Kapelu ani moderátora shanět nemusíte. Chcete radši klidný večer? Připravíme ho i bez show.\nMenu sestavíme podle vás: z našich tří menu, z české klasiky jako pečená kachna se zelím a knedlíkem nebo pečené vepřové koleno, nebo podle vašich vlastních představ. Vegetariánům a hostům s alergiemi uvaříme zvlášť.\nVánoční večírky připravujeme do 23. 12. 2026, novoroční v lednu 2027. Napište nám nezávaznou poptávku s datem a počtem hostů a pošleme vám kalkulaci.\n"
+    },
+    "termin": {
+      "cs": ""
+    },
+    "cena": {
+      "cs": ""
+    },
+    "kapacita": {
+      "cs": "až 120 hostů"
+    },
+    "polozky_nadpis": {
+      "cs": "Co balíček obsahuje:"
+    },
+    "polozky": {
+      "cs": [
+        "• Pronájem klenutého sálu zdarma, až pro 120 hostů",
+        "• Aperitiv na přivítanou",
+        "• Večeři o několika chodech – z našich menu, české klasiky nebo na míru",
+        "• Vegetariánské a bezlepkové jídlo na požádání",
+        "• Na přání interaktivní program s cimbálovou muzikou a tanečníky v krojích, do kterého hudebníci zapojují i hosty"
+      ]
+    },
+    "bloky": [
+      {
+        "nadpis": {
+          "cs": "Menu podle vašich přání"
+        },
+        "polozky": {
+          "cs": [
+            "Vaříme z masa z českých rodinných farem a ryb z jihočeského rybářství, pečivo pečeme sámi. Každé menu začíná aperitivem a sezónními předkrmy a končí domácím dezertem a kávou nebo čajem. Grilovaná masa: kuřecí prso, vepřová panenka a hovězí steak se zeleninou. Pečená masa: kachní stehno, telecí rolka a marinovaný bůček s červeným zelím a knedlíky. Rybí menu: grilovaný rybí filet se zeleninou. Máte chuť na českou klasiku? Připravíme pečenou kachnu se zelím a knedlíkem, pečené vepřové koleno nebo jiné jídlo podle vašich představ. Stačí nám napsat a domluvíme se."
+          ]
+        }
+      },
+      {
+        "nadpis": {
+          "cs": "Nápoje"
+        },
+        "polozky": {
+          "cs": [
+            "Od 19:00 do 22:00 naléváme bez omezení české pivo, moravské lahvové víno a nealkoholické nápoje. Další nápoje za příplatek (např. destiláty, káva, welcome drink)"
+          ]
+        }
+      },
+      {
+        "nadpis": {
+          "cs": "Jak může váš večer vypadat"
+        },
+        "polozky": {
+          "cs": [
+            "19:00 – Přivítání s aperitivem. Vhodná chvíle pro krátký proslov vedení. 19:00–22:00 – Večeře a neomezené nápoje. Pokud si vyberete folklorní show, mezi chody hraje cimbálová muzika a vystupují tanečníci v krojích. Program je interaktivní, hudebníci během večera zapojují i hosty."
+          ]
+        }
+      }
+    ],
+    "pozn": {
+      "cs": ""
+    },
+    "fotky": []
   }
 ]
