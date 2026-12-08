@@ -610,7 +610,7 @@
     "slug": "vanocni-a-novorocni-vecirky-pro-firmy",
     "skryty": true,
     "foto": {
-      "src": ""
+      "src": "img/uploads/2026-12/vanocni-a-novorocni-vecirky-pro-firmy-fqnb8u.jpg"
     },
     "stitek": {
       "cs": "Pro firmy"
@@ -697,6 +697,39 @@
     "pozn": {
       "cs": ""
     },
-    "fotky": []
+    "fotky": [
+      {
+        "src": "img/uploads/2026-12/vanocni-a-novorocni-vecirky-pro-firmy-s2odsy.jpg",
+        "alt": {
+          "cs": ""
+        },
+        "w": 1800,
+        "h": 1350
+      },
+      {
+        "src": "img/uploads/2026-12/vanocni-a-novorocni-vecirky-pro-firmy-9ui2yt.jpg",
+        "alt": {
+          "cs": ""
+        },
+        "w": 1800,
+        "h": 1202
+      },
+      {
+        "src": "img/uploads/2026-12/vanocni-a-novorocni-vecirky-pro-firmy-odi8o6.jpg",
+        "alt": {
+          "cs": ""
+        },
+        "w": 1800,
+        "h": 1200
+      },
+      {
+        "src": "img/uploads/2026-12/vanocni-a-novorocni-vecirky-pro-firmy-z71alv.jpg",
+        "alt": {
+          "cs": ""
+        },
+        "w": 1200,
+        "h": 1800
+      }
+    ]
   }
 ]
