@@ -672,7 +672,18 @@
         },
         "polozky": {
           "cs": [
-            "19:00 – Přivítání s aperitivem. Vhodná chvíle pro krátký proslov vedení. 19:00–22:00 – Večeře a neomezené nápoje. Pokud si vyberete folklorní show, mezi chody hraje cimbálová muzika a vystupují tanečníci v krojích. Program je interaktivní, hudebníci během večera zapojují i hosty."
+            "18:30 – Přivítání s aperitivem. Vhodná chvíle pro krátký proslov vedení.",
+            "19:00–22:00 – Večeře a neomezené nápoje. Pokud si vyberete folklorní show, mezi chody hraje cimbálová muzika a vystupují tanečníci v krojích. Program je interaktivní, hudebníci během večera zapojují i hosty."
+          ]
+        }
+      },
+      {
+        "nadpis": {
+          "cs": " Časté otázky"
+        },
+        "polozky": {
+          "cs": [
+            "Kolik to stojí? Pronájem sálu je zdarma. Cena za osobu zahrnuje večeři a neomezené nápoje a začíná na [DOPLNIT] Kč [DOPLNIT: včetně / bez DPH]. Folklorní show: [DOPLNIT: v ceně / za příplatek]."
           ]
         }
       }
