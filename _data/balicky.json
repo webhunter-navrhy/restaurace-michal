@@ -683,7 +683,10 @@
         },
         "polozky": {
           "cs": [
-            "Kolik to stojí? Pronájem sálu je zdarma. Cena za osobu zahrnuje večeři a neomezené nápoje a začíná na [DOPLNIT] Kč [DOPLNIT: včetně / bez DPH]. Folklorní show: [DOPLNIT: v ceně / za příplatek]."
+            "Kolik to stojí? Pronájem sálu je zdarma. Cena za osobu zahrnuje večeři a neomezené nápoje a začíná na [DOPLNIT] Kč [DOPLNIT: včetně / bez DPH]. Folklorní show: [DOPLNIT: v ceně / za příplatek].",
+            "Musíme mít folklorní show? Nemusíte. Večer může být i jen s večeří a volnou zábavou.",
+            "Budeme v sále sami? [DOPLNIT: od kolika hostů je sál jen pro jednu firmu]",
+            "Můžeme mít proslov nebo předávání cen? Ano, čas domluvíme předem. Mikrofon, projektor, vlastní DJ: [DOPLNIT]"
           ]
         }
       }
