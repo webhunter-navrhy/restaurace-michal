@@ -64,7 +64,10 @@
         "dekujeme_balicek": "Poptávku jsme přijali, brzy se Vám ozveme."
       },
       "sledujte": "Sledujte nás",
-      "popup_tlacitko": "Zobrazit nabídku"
+      "popup_tlacitko": "Zobrazit nabídku",
+      "cookie_text": "Používáme cookies k měření návštěvnosti, které nám pomáhá web vylepšovat. Můžete je přijmout, nebo odmítnout.",
+      "cookie_ano": "Přijmout",
+      "cookie_ne": "Odmítnout"
     },
     "home": {
       "title": "Restaurant Michal Praha 1 – folklórní představení a česká kuchyně",
@@ -332,7 +335,10 @@
         "dekujeme_balicek": "Wir haben Ihre Anfrage erhalten und melden uns in Kürze bei Ihnen."
       },
       "sledujte": "Folgen Sie uns",
-      "popup_tlacitko": "Zum Angebot"
+      "popup_tlacitko": "Zum Angebot",
+      "cookie_text": "Wir verwenden Cookies zur Reichweitenmessung, um die Website zu verbessern. Sie können sie akzeptieren oder ablehnen.",
+      "cookie_ano": "Akzeptieren",
+      "cookie_ne": "Ablehnen"
     },
     "home": {
       "title": "Restaurant Michal Prag – Folkloreshow & böhmische Küche",
@@ -600,7 +606,10 @@
         "dekujeme_balicek": "We have received your enquiry and will get back to you shortly."
       },
       "sledujte": "Follow us",
-      "popup_tlacitko": "View the offer"
+      "popup_tlacitko": "View the offer",
+      "cookie_text": "We use cookies to measure traffic, which helps us improve the site. You can accept or decline them.",
+      "cookie_ano": "Accept",
+      "cookie_ne": "Decline"
     },
     "home": {
       "title": "Restaurant Michal Prague 1 – Folklore Show & Czech Cuisine",
@@ -868,7 +877,10 @@
         "dekujeme_balicek": "Hemos recibido su solicitud y nos pondremos en contacto con usted en breve."
       },
       "sledujte": "Síganos",
-      "popup_tlacitko": "Ver la oferta"
+      "popup_tlacitko": "Ver la oferta",
+      "cookie_text": "Usamos cookies para medir el tráfico y mejorar el sitio. Puede aceptarlas o rechazarlas.",
+      "cookie_ano": "Aceptar",
+      "cookie_ne": "Rechazar"
     },
     "home": {
       "title": "Restaurant Michal Praga – espectáculo folclórico y cocina checa",
@@ -1136,7 +1148,10 @@
         "dekujeme_balicek": "Nous avons bien reçu votre demande et reviendrons vers vous très prochainement."
       },
       "sledujte": "Suivez-nous",
-      "popup_tlacitko": "Voir l’offre"
+      "popup_tlacitko": "Voir l’offre",
+      "cookie_text": "Nous utilisons des cookies pour mesurer l’audience et améliorer le site. Vous pouvez les accepter ou les refuser.",
+      "cookie_ano": "Accepter",
+      "cookie_ne": "Refuser"
     },
     "home": {
       "title": "Restaurant Michal Prague – spectacle folklorique, cuisine tchèque",
@@ -1404,7 +1419,10 @@
         "dekujeme_balicek": "Abbiamo ricevuto la Sua richiesta e La ricontatteremo al più presto."
       },
       "sledujte": "Seguici",
-      "popup_tlacitko": "Vedi l'offerta"
+      "popup_tlacitko": "Vedi l'offerta",
+      "cookie_text": "Usiamo i cookie per misurare il traffico e migliorare il sito. Puoi accettarli o rifiutarli.",
+      "cookie_ano": "Accetta",
+      "cookie_ne": "Rifiuta"
     },
     "home": {
       "title": "Restaurant Michal Praga – spettacolo folcloristico e cucina ceca",
@@ -1672,7 +1690,10 @@
         "dekujeme_balicek": "我们已收到您的咨询，将尽快与您联系。"
       },
       "sledujte": "关注我们",
-      "popup_tlacitko": "查看详情"
+      "popup_tlacitko": "查看详情",
+      "cookie_text": "我们使用 Cookie 统计访问量并改进网站。您可以接受或拒绝。",
+      "cookie_ano": "接受",
+      "cookie_ne": "拒绝"
     },
     "home": {
       "title": "迈克尔餐厅 Restaurant Michal｜布拉格民俗表演与捷克美食",

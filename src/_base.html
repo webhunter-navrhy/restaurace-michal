@@ -2,6 +2,9 @@
 <html lang="{{ hreflang }}" class="no-js">
 <head>
 <meta charset="utf-8">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+try{if(localStorage.getItem('rm-cookies')==='ano')gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});}catch(e){}</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-T9LWB9NH');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ title }}</title>
@@ -134,6 +137,20 @@
   <p></p>
 </div>
 <script>window.RM = {{ {'api': SITE.formular.api, 'id': SITE.formular.id, 'lang': lang, 'err': U.form_chyba, 'sending': U.odesilam, 'blok': SITE.formular.blokovana_data|default([])}|tojson }};</script>
+{% if SITE.indexovat and not noindex %}
+<div class="cookie-lista" id="cookie-lista" role="dialog" aria-label="Cookies" hidden>
+  <p>{{ U.cookie_text }}</p>
+  <div class="cookie-btn">
+    <button type="button" class="cookie-ano" data-cookies="ano">{{ U.cookie_ano }}</button>
+    <button type="button" class="cookie-ne" data-cookies="ne">{{ U.cookie_ne }}</button>
+  </div>
+</div>
+<script>(function(){var l=document.getElementById('cookie-lista');if(!l)return;var K='rm-cookies',v=null;
+try{v=localStorage.getItem(K)}catch(e){}if(!v)l.hidden=false;
+l.addEventListener('click',function(e){var b=e.target.closest('[data-cookies]');if(!b)return;var val=b.getAttribute('data-cookies');
+try{localStorage.setItem(K,val)}catch(e){}l.hidden=true;
+if(val==='ano'&&window.gtag)gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});});})();</script>
+{% endif %}
 <script src="{{ B }}assets/js/web.js?v={{ V.js }}" defer></script>
 </body>
 </html>

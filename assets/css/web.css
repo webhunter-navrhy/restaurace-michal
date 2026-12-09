@@ -737,3 +737,14 @@ html:lang(zh-Hans) .mset__head small { font-style: normal; }
   .pop__body p:not(.kicker):not(.pop__meta) { margin-bottom: 1.2rem; }
 }
 @media (prefers-reduced-motion: reduce) { .pop, .pop__box { transition: none; } }
+
+/* Cookie souhlas */
+.cookie-lista{position:fixed;left:clamp(14px,4vw,32px);right:clamp(14px,4vw,32px);bottom:clamp(14px,4vw,26px);z-index:300;max-width:720px;margin-inline:auto;background:var(--ink);color:var(--paper);padding:17px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap;justify-content:space-between;box-shadow:0 14px 44px rgba(0,0,0,.3);border-radius:4px}
+.cookie-lista[hidden]{display:none}
+.cookie-lista p{margin:0;flex:1 1 280px;font-size:13.5px;line-height:1.55}
+.cookie-btn{display:flex;gap:10px;flex-shrink:0}
+.cookie-lista button{min-height:40px;padding:0 20px;font:inherit;font-size:13px;border-radius:3px;cursor:pointer;border:1px solid transparent;letter-spacing:.02em}
+.cookie-ano{background:var(--accent);color:#fff;border-color:var(--accent)}
+.cookie-ano:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.cookie-ne{background:transparent;color:var(--paper);border-color:rgba(251,248,242,.45)}
+.cookie-ne:hover{background:var(--paper);color:var(--ink)}
